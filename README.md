@@ -10,6 +10,7 @@ These are not prompt tricks. They are quality gates: what to check, what counts 
 |---|---|
 | [skills-bank-first](skills/skills-bank-first/SKILL.md) | Before any task: check a skills bank for an existing skill that gives a better result, and keep the bank growing with vetted finds |
 | [business-idea-validation](skills/business-idea-validation/SKILL.md) | Researching a new business idea before pitching it: competitors, market size, whole-job buildability, honest verdict |
+| [client-website-demo-qa](skills/client-website-demo-qa/SKILL.md) | Building or checking a client website demo, redesign, or designed email that must render on a phone and from an inbox |
 
 ## How to use a skill
 
